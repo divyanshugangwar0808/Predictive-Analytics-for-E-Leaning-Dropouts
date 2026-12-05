@@ -164,9 +164,6 @@ Explore further enhancements, including automated alerts, personalized learning 
 | Student Dashboards | Planned |
 
 
-## ⚠️ Disclaimer
-
-This project is being developed for academic and educational purposes. Model predictions are intended as experimental risk classifications and should not be treated as verified student dropout outcomes or as the sole basis for educational decisions.
 
 ## 🤝 Contributions
 
